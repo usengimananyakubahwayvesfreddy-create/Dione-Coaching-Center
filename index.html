@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dione Coaching Center</title>
+<link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <h1>Dione Coaching Center</h1>
+        <p>Excellence in Technology Education</p>
+    </div>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <div class="container nav-container">
+        <div class="logo">Dione Coaching</div>
+        <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h2>Build Your Future With Technology</h2>
+        <p>Professional training in computer skills, software development, networking, and ICT for career-ready skills.</p>
+        <a href="admissions.html" class="btn">Apply Now</a>
+    </div>
+</section>
+
+<!-- About Snippet -->
+<section class="about">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>Dione Coaching Center, based in Musanze City, empowers students with practical, industry-ready technology skills. Our mission is to nurture innovation, creativity, and professional excellence in the field of ICT.</p>
+        <div class="about-features">
+            <div class="feature">
+                <h3>Our Vision</h3>
+                <p>To be the leading technology training institution in Rwanda and beyond.</p>
+            </div>
+            <div class="feature">
+                <h3>Our Mission</h3>
+                <p>Provide practical, hands-on technology education that prepares students for real-world careers.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Programs Section -->
+<section class="programs">
+    <div class="container">
+        <h2>Our Programs</h2>
+        <div class="program-box">
+            <div class="program"><h3>Computer Skills</h3><p>Basic to advanced computer literacy for personal and professional growth.</p></div>
+            <div class="program"><h3>Software Development</h3><p>Learn web and mobile application development, coding, and software design.</p></div>
+            <div class="program"><h3>Networking</h3><p>Network installation, management, and troubleshooting in real-world scenarios.</p></div>
+            <div class="program"><h3>Cybersecurity</h3><p>Protect systems and data with ethical hacking and security protocols.</p></div>
+            <div class="program"><h3>Data Analysis</h3><p>Develop skills in analyzing data to support business and technology decisions.</p></div>
+            <div class="program"><h3>Cloud Computing</h3><p>Deploy and manage scalable cloud services and applications.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2>Why Choose Dione?</h2>
+        <div class="feature-box">
+            <div class="feature-item"><h3>Hands-On Training</h3><p>Practical experience ensures students are job-ready.</p></div>
+            <div class="feature-item"><h3>Expert Trainers</h3><p>Learn from experienced professionals in technology fields.</p></div>
+            <div class="feature-item"><h3>Modern Labs</h3><p>State-of-the-art computer labs and training facilities.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Registration Section -->
+<section class="registration">
+    <div class="container">
+        <h2>Register Now</h2>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+                <option value="">Select Program</option>
+                <option value="computer-skills">Computer Skills</option>
+                <option value="software-development">Software Development</option>
+                <option value="networking">Networking</option>
+                <option value="cybersecurity">Cybersecurity</option>
+                <option value="data-analysis">Data Analysis</option>
+                <option value="cloud-computing">Cloud Computing</option>
+            </select>
+            <button type="submit" class="register">Register</button>
+        </form>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <div class="container">
+        <h2>What Our Students Say</h2>
+        <div class="testimonial-box">
+            <div class="testimonial"><p>"Dione Coaching Center gave me the skills I needed to start my IT career!"</p><h4>- Jeanette K.</h4></div>
+            <div class="testimonial"><p>"The trainers are highly experienced and supportive."</p><h4>- Samuel M.</h4></div>
+            <div class="testimonial"><p>"Practical sessions prepared me for real-world job challenges."</p><h4>- Aline T.</h4></div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2025 Dione Coaching Center. All rights reserved.</p>
+        <p>Follow us on:
+            <a href="#" target="_blank">Facebook</a> |
+            <a href="#" target="_blank">Twitter</a> |
+            <a href="#" target="_blank">Instagram</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+// Mobile menu toggle
+const mobileMenu = document.getElementById('mobile-menu');
+const navLinks = document.querySelector('.nav-links');
+
+mobileMenu.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
